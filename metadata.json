@@ -1,0 +1,6 @@
+{
+  "name": "Yandex Go — Toshkent",
+  "description": "Toshkent xaritasi bilan real ishlaydigan Yandex Go demo ilovasi: taksi chaqirish, yetkazish, taom buyurtma qilish va elektro-skuter ijarasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
